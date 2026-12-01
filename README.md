@@ -1,4 +1,8 @@
-# Tiny Checkers Engine
+# hong47-checkers
+
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/Hong47-cyber/hong47-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/Hong47-cyber/hong47-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 An 8x8 English draughts engine in a single 4,096-byte Python file
 (`main.py`, standard library only), built for the Make.fun bounty
@@ -21,7 +25,14 @@ An 8x8 English draughts engine in a single 4,096-byte Python file
   presses for wins when ahead and steers for draws when behind.
 - Plays a lone legal move at once; never exceeds the 10 s/move limit.
 
-## Files
+## Run it
 
-- `main.py` — the whole engine (4,037 bytes)
-- `LICENSE` — MIT
+```sh
+python3 main.py
+```
+
+The engine speaks the harness protocol over `MAKEFUN_ENV_URL`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
