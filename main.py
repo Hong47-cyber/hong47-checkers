@@ -8,7 +8,7 @@ for i in range(32):
  for d,e in((-1,-1),(-1,1),(1,-1),(1,1)):
   m=Y(r+d,f+e);l=Y(r+2*d,f+2*e);n.append(m);j.append((m,l))
  N.append(tuple(n));J.append(tuple(j))
-T=';CHK>AEACABBAB?CCC<=BBD<EEC@AAAA3WKA8O=AJOE5EIG4G9A>E;9CJID7GFAB'
+T=';EJN?BEBDBCBACADDE>?CFF=GKIFAAAA3WKA8O=AJOE5EIG4G9A>E;9CJID7GFAB'
 M=tuple(4*(ord(c)-65)for c in T[:32]);K=tuple(4*(ord(c)-65)for c in T[32:])
 Q=(0,1,2,3)
 L=(Q,(0,1),(),(2,3),Q)

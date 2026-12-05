@@ -17,12 +17,12 @@ An 8x8 English draughts engine in a single 4,096-byte Python file
   entries), killer moves, capture-first move ordering.
 - Quiescence search: captures are compulsory, so they are searched past
   the horizon with no stand-pat while a capture is available.
-- Evaluation: fitted piece-square tables (learned by distilling
-  30,000-node search over 4,417 positions), material (man 100,
-  king 201), mobility, and a penalty for a blocked man (no forward
+- Evaluation: fitted piece-square tables (man tables shrinkage-refit
+  over 8,725 positions distilled from 30,000-node search), material (man 100,
+  king 192), mobility, and a penalty for a blocked man (no forward
   quiet move), which keeps the engine out of trapped positions; plus a
   small bonus for a man that can crown on the next move.
-- Grade-local practice mean Elo 1,274 (3 trials) on the house ladder.
+- Grade-local practice mean Elo 1,295 (3 trials) on the house ladder.
 - Models the 40-ply no-capture draw rule inside the search, so it
   presses for wins when ahead and steers for draws when behind.
 - Plays a lone legal move at once; never exceeds the 10 s/move limit.
